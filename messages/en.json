@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "techStack": "Tech Stack",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Shuaipotian",
+    "title": "Full-Stack Developer & AI Builder",
+    "subtitle": "Crafting elegant SaaS products with cutting-edge AI technology. Building the future, one project at a time.",
+    "cta": "View My Work",
+    "github": "GitHub Profile"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "A passionate developer who loves building things",
+    "description": "I'm a full-stack developer specializing in building modern web applications with Next.js, React, and AI integrations. I love creating SaaS products that solve real problems and push the boundaries of what's possible with technology.",
+    "highlights": {
+      "projects": "6+ SaaS Projects",
+      "stack": "Modern Tech Stack",
+      "ai": "AI-Powered Solutions",
+      "global": "Serving Global Users"
+    }
+  },
+  "projects": {
+    "title": "My Projects",
+    "subtitle": "A showcase of SaaS products I've built",
+    "viewProject": "View Project",
+    "viewSource": "Source Code",
+    "fastsaas": {
+      "name": "FastSaaS",
+      "description": "A comprehensive SaaS boilerplate and starter kit for rapidly building production-ready web applications with Next.js, featuring authentication, payments, AI integration, and more."
+    },
+    "picmagic": {
+      "name": "PicMagic",
+      "description": "An AI-powered image generation and editing platform that transforms your ideas into stunning visuals using state-of-the-art AI models."
+    },
+    "smartexcel": {
+      "name": "SmartExcel",
+      "description": "An intelligent Excel tool powered by AI that helps users create, analyze, and transform spreadsheet data with natural language commands."
+    },
+    "veomagic": {
+      "name": "VeoMagic",
+      "description": "An AI video generation platform that creates professional-quality videos from text prompts, powered by cutting-edge video AI models."
+    },
+    "voicemake": {
+      "name": "VoiceMake",
+      "description": "An AI-powered voice synthesis and audio tool that converts text to natural-sounding speech with multiple languages and voice styles."
+    },
+    "contentflow": {
+      "name": "ContentFlow",
+      "description": "A content management and automation platform that streamlines content creation, publishing, and distribution across multiple channels."
+    }
+  },
+  "techStack": {
+    "title": "Tech Stack",
+    "subtitle": "Technologies I work with every day",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "ai": "AI & ML",
+    "tools": "Tools & Services"
+  },
+  "blog": {
+    "title": "Blog & Writing",
+    "subtitle": "Thoughts on development, AI, and building products",
+    "readMore": "Read More",
+    "visitBlog": "Visit My Blog"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's build something amazing together",
+    "email": "Email Me",
+    "github": "GitHub",
+    "description": "I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision."
+  },
+  "footer": {
+    "copyright": "© 2026 Shuaipotian. All rights reserved.",
+    "builtWith": "Built with Next.js, Tailwind CSS & Motion"
+  },
+  "common": {
+    "switchLang": "中文",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode"
+  }
+}
+

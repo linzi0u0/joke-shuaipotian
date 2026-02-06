@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我",
+    "projects": "项目展示",
+    "techStack": "技术栈",
+    "blog": "博客",
+    "contact": "联系我"
+  },
+  "hero": {
+    "greeting": "你好，我是",
+    "name": "帅破天",
+    "title": "全栈开发者 & AI 产品构建者",
+    "subtitle": "用前沿 AI 技术打造优雅的 SaaS 产品，一步步构建未来。",
+    "cta": "查看我的作品",
+    "github": "GitHub 主页"
+  },
+  "about": {
+    "title": "关于我",
+    "subtitle": "一个热爱构建的开发者",
+    "description": "我是一名全栈开发者，擅长使用 Next.js、React 和 AI 技术构建现代 Web 应用。我热衷于创建解决实际问题的 SaaS 产品，不断探索技术的边界。",
+    "highlights": {
+      "projects": "6+ SaaS 项目",
+      "stack": "前沿技术栈",
+      "ai": "AI 驱动方案",
+      "global": "服务全球用户"
+    }
+  },
+  "projects": {
+    "title": "项目展示",
+    "subtitle": "我构建的 SaaS 产品合集",
+    "viewProject": "查看项目",
+    "viewSource": "源代码",
+    "fastsaas": {
+      "name": "FastSaaS",
+      "description": "一个全面的 SaaS 脚手架和启动工具包，使用 Next.js 快速构建生产级 Web 应用，集成身份验证、支付、AI 等功能。"
+    },
+    "picmagic": {
+      "name": "PicMagic",
+      "description": "AI 驱动的图像生成与编辑平台，使用最先进的 AI 模型将你的创意转化为令人惊叹的视觉效果。"
+    },
+    "smartexcel": {
+      "name": "SmartExcel",
+      "description": "AI 赋能的智能 Excel 工具，帮助用户通过自然语言命令创建、分析和转换电子表格数据。"
+    },
+    "veomagic": {
+      "name": "VeoMagic",
+      "description": "AI 视频生成平台，通过文本提示创建专业品质的视频，采用前沿视频 AI 模型驱动。"
+    },
+    "voicemake": {
+      "name": "VoiceMake",
+      "description": "AI 语音合成与音频工具，将文本转换为自然逼真的语音，支持多种语言和声音风格。"
+    },
+    "contentflow": {
+      "name": "ContentFlow",
+      "description": "内容管理与自动化平台，简化多渠道内容的创建、发布和分发流程。"
+    }
+  },
+  "techStack": {
+    "title": "技术栈",
+    "subtitle": "我每天使用的技术",
+    "frontend": "前端",
+    "backend": "后端",
+    "ai": "AI & 机器学习",
+    "tools": "工具 & 服务"
+  },
+  "blog": {
+    "title": "博客 & 文章",
+    "subtitle": "关于开发、AI 和产品构建的思考",
+    "readMore": "阅读更多",
+    "visitBlog": "访问我的博客"
+  },
+  "contact": {
+    "title": "联系我",
+    "subtitle": "让我们一起构建伟大的产品",
+    "email": "发送邮件",
+    "github": "GitHub",
+    "description": "我始终乐于讨论新项目、创意想法，或加入你的愿景之中。"
+  },
+  "footer": {
+    "copyright": "© 2026 帅破天。保留所有权利。",
+    "builtWith": "使用 Next.js、Tailwind CSS 和 Motion 构建"
+  },
+  "common": {
+    "switchLang": "English",
+    "darkMode": "深色模式",
+    "lightMode": "浅色模式"
+  }
+}
+
