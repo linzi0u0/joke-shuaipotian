@@ -99,7 +99,7 @@ export function Hero() {
           </motion.a>
 
           <motion.a
-            href="https://github.com/shuaipotian-joke"
+            href="https://github.com/linzi0u0"
             target="_blank"
             rel="noopener noreferrer"
             className="group px-8 py-4 rounded-xl font-semibold border border-slate-300 dark:border-white/20 text-slate-700 dark:text-white hover:border-purple-500 dark:hover:border-purple-400 hover:text-purple-500 dark:hover:text-purple-400 transition-all"

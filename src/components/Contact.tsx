@@ -10,7 +10,7 @@ const socialLinks = [
   {
     name: "GitHub",
     icon: Github,
-    url: "https://github.com/shuaipotian-joke",
+    url: "https://github.com/linzi0u0",
     color: "from-gray-600 to-gray-800 dark:from-gray-400 dark:to-gray-200",
     hoverGlow: "group-hover:shadow-gray-500/25",
   },
